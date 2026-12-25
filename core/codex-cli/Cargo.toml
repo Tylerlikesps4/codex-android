@@ -1,0 +1,9 @@
+[package]
+name = "codex-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+codex-core = { path = "../codex-core" }
+serde_json = "1.0"

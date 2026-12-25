@@ -1,0 +1,17 @@
+name: The Glass Citadel
+workspace_preset: hybrid
+max_snapshots_per_file: 20
+calendar:
+  name: Aether Reckoning
+  months_per_year: 12
+  days_per_month: 30
+  eras:
+    - code: "1A"
+      label: First Age of Ash
+      year_offset: 1000
+    - code: "2A"
+      label: Second Age of Glass
+      year_offset: 2000
+    - code: "3A"
+      label: Third Age of Shards
+      year_offset: 3000

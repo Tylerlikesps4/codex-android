@@ -1,0 +1,2 @@
+-keep class com.codex.app.data.CodexNativeBridge { *; }
+-keep class com.codex.app.data.** { *; }

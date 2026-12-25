@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {
+      "id": "pin_citadel",
+      "type": "file",
+      "file": "Entities/Locations/glass-citadel.md",
+      "x": 480,
+      "y": 340,
+      "width": 220,
+      "height": 90,
+      "color": "4"
+    },
+    {
+      "id": "note_route",
+      "type": "text",
+      "text": "Prism Caravan Route — 4 days travel across the Rift Basin.",
+      "x": 160,
+      "y": 510,
+      "width": 260,
+      "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_route_1",
+      "fromNode": "note_route",
+      "toNode": "pin_citadel",
+      "label": "Ascent Bridge"
+    }
+  ]
+}

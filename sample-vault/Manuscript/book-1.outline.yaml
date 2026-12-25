@@ -1,0 +1,10 @@
+title: The Glass Citadel
+subtitle: Book I of the Shattered Spire
+author: Demo Author
+acts:
+  - title: Act I — Fractures
+    chapters:
+      - title: Chapter 1 — The Return to the Spire
+        scenes:
+          - ch01-s01-arrival
+          - ch01-s02-flashback

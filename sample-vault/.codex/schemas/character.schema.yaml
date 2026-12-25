@@ -1,0 +1,38 @@
+id: character
+title: Aether Character Sheet
+entity_type: character
+icon: person
+accent_hex: "#6750A4"
+description: Customized fork of the default Character schema with Resonance rating.
+fields:
+  - key: status
+    label: Status
+    kind: single_select
+    section: Identity
+    required: true
+    options: [alive, missing, deceased, fractured]
+  - key: stats.role
+    label: Story Role
+    kind: short_text
+    section: Identity
+  - key: stats.faction
+    label: Faction
+    kind: entity_ref
+    section: Allegiance
+    target_type: faction
+  - key: stats.resonance
+    label: Aether Resonance (1-10)
+    kind: stat_bar
+    section: Powers
+  - key: birth_date
+    label: Birth Date
+    kind: calendar_date
+    section: Chronology
+  - key: death_date
+    label: Death Date
+    kind: calendar_date
+    section: Chronology
+default_sections:
+  - Physical Appearance
+  - Core Motivation
+  - Secret Flaw

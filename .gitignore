@@ -1,0 +1,20 @@
+# Rust
+/core/target/
+**/*.rs.bk
+
+# Android / Gradle
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/app/src/main/jniLibs/
+/android/local.properties
+*.iml
+.idea/
+
+# Codex Index & Temp
+**/.codex/index.db
+**/.codex/index.db-*
+**/.codex/snapshots/
+*.epub
+*.apk
+.DS_Store
